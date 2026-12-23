@@ -1,0 +1,112 @@
+== INGREDIENT
+id: t1
+material: Bergamot
+family: top
+halflife: 0.5
+potency: 1
+slot: 1
+holds:
+0: The air asks nothing of your skin.
+1: The air asks nothing.
+2: The air.
+
+== INGREDIENT
+id: t2
+material: Neroli
+family: top
+halflife: 0.6
+potency: 1
+slot: 2
+holds:
+0: Light has not left the tiles.
+1: Light has left the tiles.
+2: the tiles.
+
+== INGREDIENT
+id: t3
+material: Black Pepper
+family: top
+halflife: 0.4
+potency: 1
+slot: 3
+holds:
+0: Your skin is not the boundary.
+1: Your skin is the boundary.
+2: the boundary.
+
+== INGREDIENT
+id: h1
+material: Rose
+family: heart
+halflife: 2
+potency: 1
+slot: 4
+holds:
+0: You can leave the room warm without staying.
+1: You can leave the room warm.
+2: You can leave the room.
+3: the room.
+
+== INGREDIENT
+id: h2
+material: Iris
+family: heart
+halflife: 2.5
+potency: 1
+slot: 5
+holds:
+0: The light almost holds the shape of a flower.
+1: The light holds the shape of a flower.
+2: The light holds a flower.
+3: a flower.
+
+== INGREDIENT
+id: h3
+material: Jasmine
+family: heart
+halflife: 1.5
+potency: 1
+slot: 6
+holds:
+0: The room is too full of white flowers.
+1: The room is full of white flowers.
+2: The room is white.
+3: white.
+
+== INGREDIENT
+id: b1
+material: Cedarwood
+family: base
+halflife: 8
+potency: 1
+slot: 8
+holds: h1:1, h2:1, h3:1
+0: The cold stays in the wood.
+1: The cold stays.
+2: The cold.
+
+== INGREDIENT
+id: b2
+material: Sandalwood
+family: base
+halflife: 10
+potency: 1
+slot: 9
+holds: t1:3, t2:3, t3:3
+0: The wood remembers no footsteps.
+1: The wood remembers footsteps.
+2: footsteps.
+
+== ACCORD
+id: a1
+type: echo
+members: t1 0-1 ; h3 0-1
+after_reapply: no
+line: Even the air can take up too much room.
+
+== ACCORD
+id: a2
+type: contradiction
+members: t2 1-2 ; b1 0-1
+after_reapply: no
+line: The light has a temperature of its own.

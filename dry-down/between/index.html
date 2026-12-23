@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Between Languages · Dry Down</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="web/style.css">
+  <link rel="stylesheet" href="between/paired.css">
+  <link rel="stylesheet" href="web/entry.css">
+  <script defer src="web/entry.js"></script>
+</head>
+<body data-stage="compose">
+<header>
+  <h1>Dry <i>Down</i><span>Between Languages</span></h1>
+  <nav aria-label="Artwork controls">
+    <button id="mute" aria-label="Mute sound" aria-pressed="false">Mute</button>
+    <button id="expand" hidden>Fullscreen</button>
+    <a href="index.html">English edition</a><a href="../index.html#works" class="back" target="_top">Portfolio ↗</a>
+    <button data-open="about">About</button>
+  </nav>
+</header>
+<main>
+  <p id="audioStatus" role="status" hidden></p>
+  <p id="error" role="alert" hidden></p>
+  <section id="compose" class="paper" aria-labelledby="composition" hidden>
+    <div class="row folio"><span>I &nbsp; / &nbsp; III</span><span id="counts" aria-live="polite"></span></div>
+    <h2 id="composition" tabindex="-1">Composition</h2>
+    <div class="row audition"><p class="instruction">Choose 20 drops across 3–6 materials.</p><button id="begin" type="button">Start experience <span aria-hidden="true">→</span></button><button hidden id="listen" class="link" aria-pressed="false" disabled>Listen</button></div>
+    <p class="coverage">Three of eight materials have paired readings — Bergamot, Iris and Jasmine. Any valid formula works.</p>
+    <div id="materials"></div>
+    <div class="row actions">
+      <button id="clear" class="link">Clear</button>
+      <span id="hint" role="status"></span>
+      <button class="primary" id="apply" disabled>Apply <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+  <section id="reading" aria-labelledby="phase" hidden>
+    <article class="paper" id="sheet">
+      <div class="row folio">
+        <h2 id="heading" tabindex="-1"><span id="number"></span> &nbsp; / &nbsp; <span id="phase"></span></h2>
+        <span id="modelTime" role="timer" aria-label="Model time"></span>
+      </div>
+      <div id="strip" aria-hidden="true"></div>
+      <div id="poem" aria-live="polite" aria-atomic="true"></div>
+      <div class="row signature">
+        <div id="imprint" aria-hidden="true"></div>
+        <span class="print-title">Dry <i>Down</i> · Between Languages</span>
+        <button id="details" data-open="summary" hidden>Composition</button>
+        <button id="reapply" hidden>Reapply</button>
+      </div>
+    </article>
+    <div id="after">
+      <button id="again">Compose again</button>
+      <button id="notesButton" hidden>Reading notes</button>
+      <button id="keep" hidden>Keep the trace <span aria-hidden="true">↗</span></button>
+    </div>
+  </section>
+</main>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">Dry <i>Down</i></h2>
+  <p>Your proportions shape the writing and the music. The performance lasts five minutes. Time continues while this note is open.</p>
+  <p><a href="about.html" target="_blank" rel="noopener">Access and sources ↗</a></p>
+  <form method="dialog"><button class="link">Close</button></form>
+</dialog>
+<dialog id="notes" aria-labelledby="notesTitle">
+  <div class="row"><h2 id="notesTitle">Reading notes</h2><form method="dialog"><button class="link">Close</button></form></div>
+  <div id="entries"></div>
+</dialog>
+<dialog id="summary" aria-labelledby="summaryTitle">
+  <h2 id="summaryTitle">Composition</h2>
+  <dl id="doses"></dl>
+  <p id="times"></p>
+  <form method="dialog"><button class="link">Close</button></form>
+</dialog>
+</body>
+</html>

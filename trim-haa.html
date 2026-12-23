@@ -1,29 +1,35 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRIM-HAA — Zhiji Wang</title>
+<meta name="description" content="A Python prototype for comparing how two readings use evidence.">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>TRIM-HAA · Zhiji Wang</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet" href="projects.css">
 <link rel="canonical" href="https://zhijiwang.github.io/trim-haa.html">
-</head><body class="paper" id="top">
-<a href="#main" class="skip">Skip to content</a>
-<header class="mast"><a class="wordmark" href="index.html">Zhiji Wang</a>
-<nav aria-label="Primary"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="location">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav></header>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="dry-down/web/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="folio.css">
+<meta property="og:site_name" content="Zhiji Wang">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TRIM-HAA — Zhiji Wang">
+<meta property="og:description" content="A Python prototype for comparing how two readings use evidence.">
+<meta property="og:url" content="https://zhijiwang.github.io/trim-haa.html">
+
+<script defer src="folio.js"></script>
+</head>
+<body id="top" class="trim-haa">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<a class="name" href="index.html">Zhiji Wang<span lang="zh-Hans" class="seal">王治霁</span></a>
+<span class="role">Artist, filmmaker and researcher <br>in computational media</span>
+<nav aria-label="Main"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="page">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav>
+</header>
 <main id="main">
-<div class="context"><a href="index.html#research">← Research</a><span>Research software · Python</span></div>
-<header class="paper-head"><h1>TRIM-HAA</h1><p class="deck">When a reader and a language model give a text the same label, do they point to the same passage as evidence?</p></header>
-<section class="chapter"><h2>One label, two passages</h2><div>
-<p>In test case C02, the reader selects the first passage. The model selects the second. Both assign the same label. A comparison of labels alone would miss the difference.</p>
-<div class="comparison test"><div><span>Reader · label_a</span><strong>C02_S1</strong></div><div><span>Model · label_a</span><strong>C02_S2</strong></div></div>
-<p class="guide">Synthetic example from the software tests. The identifiers refer to two different segments of the same text.</p>
-</div></section>
-<section class="chapter"><h2>How it works</h2><div>
-<p>TRIM-HAA stores the selected text segments alongside the label, the reasoning behind it and the reader’s uncertainty. It preserves the initial record so that later readings can be compared with it.</p>
-<p>The comparison counts the segments the two records share and divides by the number of distinct segments either record selects. Here the overlap is zero. The score describes where the readings draw their evidence. It cannot decide which interpretation is better.</p>
-<p class="guide">Software prototype. This example tests the comparison routine. It provides no evidence of an effect on human readers.</p>
-<div class="actions"><a href="https://github.com/ZhijiWang/TRIM">View code and documentation ↗</a></div></div></section>
+<div class="crumb"><a href="index.html#research">← &nbsp; Research</a></div><header class="heading"><h1>TRIM-HAA</h1><p class="medium">Research software</p></header><p class="subtitle">Which passages led us to that reading?</p><section class="essay block"><h2>In a Grove</h2><div><p>I selected five passages from Ryūnosuke Akutagawa’s story. A language model selected seven. We shared four of the eight distinct passages. I left the role of a third person unresolved. The model favoured the account of a self-inflicted death.</p><p>The prototype keeps the two annotations separate until both have been recorded. The comparison tells me where to reread the story. It cannot resolve the disagreement.</p><p class="medium">A worked example with two records. There has been no human participant study.</p><a href="https://github.com/ZhijiWang/TRIM">Code and supporting records ↗</a></div></section>
+
 </main>
-<footer class="foot"><a href="index.html#research"><span aria-hidden="true">←</span> Research</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
-</body></html>
+<footer><a href="archive.html">Archive</a><a href="ucsc.html">For UCSC reviewers</a><a href="mailto:wangzhiji08@gmail.com">wangzhiji08@gmail.com</a><a href="#top">Back to top ↑</a></footer>
+
+</body>
+</html>

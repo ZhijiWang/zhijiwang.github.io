@@ -1,0 +1,46 @@
+[
+  {
+    "id": "t1.fr", "parent": "t1", "lang": "fr",
+    "tokens": ["Le","sucre","ne","garde","pas","l’été","."],
+    "stages": [
+      {"ids":[0,1,2,3,4,5,6], "text":"Le sucre ne garde pas l’été.", "gloss":"Sugar does not keep summer."},
+      {"ids":[0,1,3,4,5,6], "text":"Le sucre garde pas l’été.", "gloss":"Sugar does not keep summer. (Colloquial register.)"},
+      {"ids":[0,1,3,5,6], "text":"Le sucre garde l’été.", "gloss":"Sugar keeps summer."}
+    ],
+    "changes": ["Register changes; negative polarity remains.", "Negative polarity becomes positive."],
+    "sources": ["FR01","FR02"],
+    "theme": "Preservation",
+    "record": "Bergamotes de Nancy are hard sweets made with bergamot essence. The confection holds a flavour. Summer is an invention of the poem.",
+    "note": "Removing ne shifts the register while pas still negates the verb. When pas falls away, the same verb makes an affirmative claim."
+  },
+  {
+    "id": "h2.ja", "parent": "h2", "lang": "ja",
+    "tokens": ["花","が","散って","から","、","根","に","香り","が","生まれる","。"],
+    "stages": [
+      {"ids":[0,1,2,3,4,5,6,7,8,9,10], "text":"花が散ってから、根に香りが生まれる。", "gloss":"After the flowers fall, fragrance is born in the root."},
+      {"ids":[5,6,7,8,9,10], "text":"根に香りが生まれる。", "gloss":"Fragrance is born in the root."},
+      {"ids":[5,6,9,10], "text":"根に生まれる。", "gloss":"Born in the root."},
+      {"ids":[5,6,10], "text":"根に。", "gloss":"In the root."}
+    ],
+    "changes": ["Temporal context disappears.", "The explicit subject disappears.", "The predicate disappears, leaving an open locative fragment."],
+    "sources": ["JA01"],
+    "theme": "Emergence",
+    "record": "The scent of orris develops as harvested iris rhizomes mature. A rhizome is an underground stem, distinct from a root. The poem chooses 根, “root”, and imagines a birth after the flowers fall.",
+    "note": "The time clause goes first, then the named subject, then the predicate. The particle に remains attached to a place, leaving the ending open."
+  },
+  {
+    "id": "h3.zh", "parent": "h3", "lang": "zh-Hans",
+    "tokens": ["茶里","不","见","花","，","只","闻","花","香","。"],
+    "stages": [
+      {"ids":[0,1,2,3,4,5,6,7,8,9], "text":"茶里不见花，只闻花香。", "gloss":"No flowers are visible in the tea; only their fragrance is perceived."},
+      {"ids":[1,2,3,4,5,6,7,8,9], "text":"不见花，只闻花香。", "gloss":"No flowers are visible; only their fragrance is perceived."},
+      {"ids":[5,6,8,9], "text":"只闻香。", "gloss":"Only fragrance is perceived."},
+      {"ids":[6,9], "text":"闻。", "gloss":"To smell; to hear, in other linguistic contexts."}
+    ],
+    "changes": ["The physical location disappears.", "The absent flower and its explicit name disappear.", "The sensory object disappears, leaving the act of perception open."],
+    "sources": ["ZH01","ZH02"],
+    "theme": "Retention and perception",
+    "record": "In a Fuzhou jasmine tea process, tea absorbs fragrance and the flowers are then separated. The unseen flowers belong to this imagined cup. Other jasmine teas can contain flowers.",
+    "note": "The tea disappears, then both mentions of the flower, then the object of perception. Fragrance gives 闻 its sense of smelling here. In other contexts it can mean hearing. The ending leaves the act open."
+  }
+]

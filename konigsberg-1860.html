@@ -1,29 +1,80 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Königsberg, 1860 — Zhiji Wang</title>
+<meta name="description" content="What does the date next to a building mean?">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>Königsberg, 1860 · Zhiji Wang</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet" href="projects.css">
 <link rel="canonical" href="https://zhijiwang.github.io/konigsberg-1860.html">
-</head><body class="paper" id="top">
-<a href="#main" class="skip">Skip to content</a>
-<header class="mast"><a class="wordmark" href="index.html">Zhiji Wang</a>
-<nav aria-label="Primary"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="location">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav></header>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="dry-down/web/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="folio.css">
+<meta property="og:site_name" content="Zhiji Wang">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Königsberg, 1860 — Zhiji Wang">
+<meta property="og:description" content="What does the date next to a building mean?">
+<meta property="og:url" content="https://zhijiwang.github.io/konigsberg-1860.html">
+
+<script defer src="records.js"></script>
+<script defer src="map.js"></script>
+<script defer src="folio.js"></script>
+</head>
+<body id="top" class="study konigsberg-1860">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<a class="name" href="index.html">Zhiji Wang<span lang="zh-Hans" class="seal">王治霁</span></a>
+<span class="role">Artist, filmmaker and researcher <br>in computational media</span>
+<nav aria-label="Main"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="page">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav>
+</header>
 <main id="main">
-<div class="context"><a href="index.html#research">← Research</a><span>Digital humanities · 2026</span></div>
-<header class="paper-head"><h1>Königsberg, 1860</h1><p class="deck">What changes when a map of 1860 is edited in 2026?</p></header>
-<section class="chapter"><h2>One historical year</h2><div>
-<p>Keep the year on the map fixed at 1860. Run the same query against two saved versions of OpenHistoricalMap. In April, all 763 objects in the study appear. In November, 654 do.</p>
-<div class="comparison" aria-label="Matching objects in the same 1860 query"><div><span>12 April 2026</span><strong>763</strong></div><div><span>9 November 2026</span><strong>654</strong></div></div>
-<p class="guide">Objects matching the 1860 query within the study group. The dates above refer to saved versions of the database.</p></div></section>
-<section class="chapter"><h2>What changed?</h2><div>
-<p>The study follows the same 763 objects across 20 snapshots. The 109 objects that dropped out of the comparison were still in the database. Editors had moved their recorded start dates from 1851 to years after 1860. That change alone tells us nothing about when a building was demolished.</p>
-<p>In <i>No.35</i>, each night’s route sheet draws on a different version of the map. The game uses 1851. Within this group of objects, the same records match in every year from 1851 through 1860 at each snapshot.</p>
-<div class="actions"><a href="no-35.html">Explore No.35 →</a></div>
-</div></section>
-<section class="chapter"><h2>Data</h2><div><p>OpenHistoricalMap contributors (CC0) · Königsberg · 10 April to 9 November 2026.</p></div></section>
+<div class="crumb"><a href="index.html#research">← &nbsp; Research</a></div><header class="heading"><h1>Königsberg, 1860</h1><p class="medium">Research</p></header><p class="subtitle">What does the date next to a building mean?</p><div class="actions"><a href="no-35.html">Playable visualisation · No. 35 ↗</a><a href="#method">How I compared the records ↓</a></div>
+ <div class="standfirst"><p>I ran the same search for Königsberg in 1860 against two versions of OpenHistoricalMap. In the first I found 763 objects. In the second I found 654. What had changed about 1860?</p></div>
+ <section id="comparison" aria-label="Two views of Königsberg in 1860">
+ <div class="pair maps">
+ <figure><h2><span>12 April 2026</span><span id="first-count">763</span></h2><canvas width="1100" height="1100" id="first" role="img" aria-label="All 763 objects in the study match on 12 April."></canvas><figcaption>Reference version · 00:33 UTC</figcaption></figure>
+ <figure><h2><span id="when">9 November 2026</span><span id="later-count">654</span></h2><canvas width="1100" height="1100" id="later" role="img" aria-label="In November, 109 objects no longer match."></canvas><figcaption id="detail">Comparison version · 21:57 UTC</figcaption></figure>
+ </div>
+ <div class="mapkey"><span>Matches 1860</span><span>Outside the result</span><span>Kantstraße 7</span></div>
+ <div id="scrub" hidden>
+ <div class="track"><label for="version">Map version <output id="num">20 / 20</output></label><input type="range" min="1" max="20" step="1" id="version" value="20"><button type="button" id="reset">Reset ↺</button></div>
+ <label class="rule"><input type="checkbox" id="known"> Require a recorded start date</label>
+ <p id="readout" aria-live="polite"></p></div>
+ <noscript>The November count fell by 109. Enable JavaScript to compare the maps.</noscript>
+ <p class="medium">Each point marks the approximate centre of one object in the study. North is up. I kept the positions fixed so that changes in the date fields are visible. Dates above the maps refer to database versions. The intervals between versions vary.</p>
+ </section><section class="essay block"><h2>An address book</h2><div><p>The date I kept coming across was 1851. It was the year of an address book used to map the city. An address in that book could tell me that somebody had recorded it by 1851. I still wouldn’t know when the house was built.</p>
+<p>Take Kantstraße 7. Early on 12 April, the start date read 1851. Later the same day it read 1885. A search for 1860 would now miss it. The change is easy to describe until you ask what the new date actually dates. Several streets took the name Kantstraße in 1885. That leaves the age of the building an open question.</p></div></section>
+<section class="essay block"><h2>109 records</h2><div><p>Between 12 April and 9 November 2026, 109 of the 763 objects stopped appearing in the 1860 result. In each case an editor had moved the start date from 1851 to a year after 1860. The objects were still in the database.</p>
+<p>It matters which versions we keep. By 19 April the count was already 654. If I had begun in May, the two totals would have suggested that very little had happened.</p></div></section>
+<section class="essay block" id="method"><h2>The date rule</h2><div><p>For this comparison I reconstructed 20 states of the same 763 objects from 3,579 versions. I counted an object if its recorded lifespan overlapped any part of 1860. When the start was missing, I ran the comparison twice, first leaving the interval open and then requiring both dates.</p>
+<p>Try the first version, from 10 April. Depending on that one decision, the same set of records returns either 763 objects or none. By the reference version on 12 April, all 763 have both dates.</p>
+<p>These are results of my own query on a fixed group of objects. They don’t measure the number of buildings in the city or reproduce the live website’s rendering.</p>
+<details id="technical"><summary>Technical sample · Filtering a year</summary>
+<p>The game expands a partial start date to the first possible day and a partial end date to the last possible day. This is the filter from the game, with a default year of 1851. In the research I supplied 1860.</p>
+<pre><code>function limit(s,late){
+ const [y,m,d]=s.split(&#x27;-&#x27;).map(Number),mo=m||(late?12:1)
+ return y*10000+mo*100+(d||(late?new Date(y,mo,0,12).getDate():1))
+}
+function at(i,t) {
+ const parts=objects[i][2]
+ for(let n=parts.length-1;n&gt;=0;n--)if(parts[n][0]&lt;=t)return parts[n][1]
+ throw Error(&#x27;Missing baseline&#x27;)
+}
+function includes(i,t,open,year=1851) {
+ const [a,b,vis]=at(i,t)
+ if(!vis||!b||(!open&amp;&amp;!a))return false
+ const lo=a?limit(a,false):0,hi=limit(b,true)
+ return lo&lt;=hi &amp;&amp; lo&lt;=year*10000+1231 &amp;&amp; hi&gt;=year*10000+101
+}</code></pre>
+<p>The two maps use the precomputed inclusion flags for each version. I chose the comparison and the two rules. AI tools assisted with the reconstruction code, checks and display.</p><a href="records.js">Map points and inclusion flags ↗</a>
+</details></div></section>
+<section class="essay block"><h2>The next shift</h2><div><p>For <i>No. 35</i> I went back to 1851. I checked every year from 1851 through 1860. Within this group, each version returned the same objects for all ten years under a given rule. I could use the year of the address book without changing which doors would light up.</p>
+<p>In the game you still have the letter. If you can’t find the address, you have to decide what to do with it.</p>
+<p class="medium">Research essay · A companion to my manuscript <i>Repairing Historical Dates</i>. Data by OpenHistoricalMap contributors (CC0). Street history from OpenStreetMap Wiki contributors.</p>
+<div class="actions"><a href="no-35.html">No. 35 ↗</a><a href="https://www.openhistoricalmap.org/relation/2745903/history">Object history ↗</a><a href="https://archive.org/details/addressbookskonigsberg/1851_Adre%C3%9Fbuch%20der%20Haupt-%20und%20Residenzstadt%20K%C3%B6nigsberg/">1851 address book ↗</a></div></div></section>
+
 </main>
-<footer class="foot"><a href="index.html#research"><span aria-hidden="true">←</span> Research</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
-</body></html>
+<footer><a href="archive.html">Archive</a><a href="ucsc.html">For UCSC reviewers</a><a href="mailto:wangzhiji08@gmail.com">wangzhiji08@gmail.com</a><a href="#top">Back to top ↑</a></footer>
+
+</body>
+</html>

@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>No.35</title><style>*{box-sizing:border-box}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>No.35</title><style>*{box-sizing:border-box}
 :root{--wood:rgba(57,34,26,1);--pine:rgba(21,68,62,1);--brass:#e1ae5e;--coal:#170f0c;--lamp:#ffeaba;--ink:rgba(53,37,24,1);--red:#8e351f;--edge:1px solid var(--coal);--rule:1px solid rgba(147,99,50,0.4)}
 body{margin:0;background:rgba(24,23,21,1);color:var(--lamp);overflow:hidden;font:19px/1.4 system-ui,sans-serif;user-select:none}
 body,#world,#hud,.interior,.opening,.interior canvas,.film,.modal{position:absolute;inset:0;width:100%;height:100%}#world,#hud{display:none}#world,.interior{pointer-events:none}
@@ -4713,7 +4713,7 @@ function control(e){
 }
 
 // Street actions know about individual letters. The press never consults the street's props.
-let W,H,px,scale,now=0,age=0,idle=0,phase=0,mode='street',english=false,busy=0,note='',pending=null,trail=[],keys=new Set(),
+let W,H,px,scale,now=0,age=0,idle=0,phase=0,mode='street',english=true,busy=0,note='',pending=null,trail=[],keys=new Set(),
  player={},track={},timeTint=0,stride=0,gait=0,delivery=null,drag=null,hits=[],pointer={x:-1,y:-1},started=false,hint=false,
  receipts=new Set(),peek=false,returnMode='street',nextTask='',journey=0,routeTime=0
 const zh=(c,e)=>english?e:c,length=(x,y)=>Math.hypot(x,y),
@@ -5959,7 +5959,7 @@ function chooseMovie(id){
 }
 
 function startGame(){
- enable();checkpoint=readCheckpoint();if(checkpoint)english=checkpoint.english
+ enable();checkpoint=readCheckpoint();if(checkpoint && !new URLSearchParams(location.search).has('en'))english=checkpoint.english
  completed=checkpoint?.mode==='complete'?checkpoint:null
  day=1;setMode('press');prologue()
 }
