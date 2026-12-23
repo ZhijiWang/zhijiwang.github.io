@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>No.35 · Zhiji Wang</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="style.css">
+<script defer src="play.js"></script>
+<link rel="stylesheet" href="live.css">
+<style>
+.postbox{width:100vw;height:100dvh;max-width:100%;max-height:100%;padding:0;margin:auto;border:0;background:#191915;color:#f2eddf}
+.postbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.postbox>div{display:flex;align-items:center;justify-content:space-between;padding:6px 16px;font-size:15px}
+.postbox iframe{display:block;width:100%;height:100%;border:0}
+body:has(.postbox[open]){overflow:hidden}
+.trio figcaption{margin-top:.65em;font-size:var(--small)}
+.trio a{display:block}
+#development ul{margin-bottom:0;padding-left:1.15em}
+#development li+li{margin-top:.65em}
+@media(max-width:800px){.instrument>img{margin:22px 0 10px}}
+@media(min-width:801px) and (max-width:1000px){.instrument{grid-template-columns:minmax(0,42fr) minmax(0,58fr)}}
+</style>
+<link rel="canonical" href="https://zhijiwang.github.io/no-35.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zhiji Wang">
+<meta property="og:title" content="No.35 · Zhiji Wang">
+<meta property="og:url" content="https://zhijiwang.github.io/no-35.html">
+<meta property="og:image" content="https://zhijiwang.github.io/no-35/street.png">
+<meta name="twitter:card" content="summary_large_image">
+</head><body class="project dry" id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><a class="wordmark" href="index.html">Zhiji Wang</a>
+<nav aria-label="Primary"><a href="index.html#works" aria-current="page">Work</a><a href="index.html#research">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav></header>
+<main id="main"><section class="instrument" aria-labelledby="name" id="experience">
+<div class="invitation">
+<p class="label">Browser game <span>Five nights</span></p>
+<h1 id="name">No.35</h1>
+<p class="line">A night-shift postman game. Each night's route sheet is printed from a historical map of Königsberg; between nights the map is edited, and doors drop off the sheet. The player delivers the post and works out why a door is no longer on the route.</p>
+<p class="how">Use a desktop browser with WebGL, a keyboard and a pointer. Select <b>EN</b> for English. Sort each letter into a tray. On the street, click a letter to walk to its door or use the arrow keys to take over.</p>
+<p class="how">All five nights take <b>4:09</b> in the recorded run. For the core mechanic, use <b>Chapter select → Night 4</b> (<b>2:20</b> to the ending). Choose <b>Start from night 4</b> at the press. Both runs used scripted inputs. Allow longer to read and explore.</p>
+<div class="launch"><a class="start" id="play" aria-haspopup="dialog" href="no-35/index.html">Play <span aria-hidden="true">→</span></a><a class="solo" href="no-35/index.html" target="_blank" rel="noopener">Open standalone <span aria-hidden="true">↗</span></a></div>
+</div>
+<img src="no-35/street.png" width="2560" height="1440" alt="On Kantstraße, the postman faces lit and dark windows while carrying a letter to number 11.">
+</section>
+<dialog class="postbox" aria-label="No.35"><div><span>No.35</span><button type="button">Close ×</button></div><iframe title="No.35 · play five nights" allowfullscreen></iframe></dialog>
+<script>
+const launch=document.getElementById('play'), box=document.querySelector('.postbox'), game=box.querySelector('iframe');
+if(box.showModal)launch.addEventListener('click',event=>{
+ if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ box.showModal();
+ game.onload=()=>{if(box.open)game.focus()};
+ game.src=launch.getAttribute('href');
+});
+box.querySelector('button').onclick=()=>box.close();
+box.onclose=()=>{game.onload=null;game.removeAttribute('src');launch.focus()};
+</script>
+<section class="chapter" id="mechanism"><h2>Computational Mechanism</h2><div>
+<p>The first sheet goes to press with a question. Should a door be printed if the register gives no start year? Each night the press checks a different saved version of the same map against the same year, 1851. A lit window tells you which doors passed that check. An editor can move a door’s start date forward between shifts. The number drops off the sheet even as the door stays in the street. On the fourth night, compare the old sheet, the door’s record and the list of street changes before deciding why to hold a letter.</p>
+</div></section>
+<section class="chapter" id="development"><h2>Artistic Development</h2><div>
+<ul>
+<li>On nights four and five, the sorting desk asks for a reason only when a letter is held.</li>
+<li>Clicking a letter and clicking a door use the same walking and knocking sequence. The arrow keys let the player take over mid-walk.</li>
+<li>The final register notice stays on screen for 5.5 seconds. The next courier takes the seven held letters and walks down an unlit street.</li>
+</ul></div></section>
+<section class="chapter" id="recordings"><h2>Documentation</h2><div>
+<p>Follow one shift at the sorting desk, step into the street, then watch the fourth night’s inquiry and the handover.</p>
+<ul class="recordings"><li><a href="media/No35.mp4" data-recording="No.35 · Five nights">Watch the gameplay edit</a><span>1:26</span></li></ul>
+<p class="guide">Recorded in English with in-game sound. No narration.</p>
+</div></section>
+<div class="trio">
+<figure><a href="no-35/street.png"><img src="no-35/street.png" loading="lazy" width="2560" height="1440" alt="A courier in a dark coat faces the houses on Kantstraße."></a><figcaption>The night route on Kantstraße</figcaption></figure>
+<figure><a href="no-35/desk.png"><img src="no-35/desk.png" loading="lazy" width="2560" height="1440" alt="The letter to Kantstraße 7 beside the street changes table."></a><figcaption>Night 4 · Why isn't this door on tonight's sheet?</figcaption></figure>
+<figure><a href="no-35/handover.png"><img src="no-35/handover.png" loading="lazy" width="2560" height="1440" alt="Seven addresses on a bundle tied with red string."></a><figcaption>The next courier takes the bundle</figcaption></figure>
+</div>
+<section class="chapter" id="evidence"><h2>Research &amp; Technical Evidence</h2><div>
+<p>Every door, date and disappearance in the game comes from my study of date maintenance on OpenHistoricalMap: 763 Königsberg objects followed across 20 snapshots, April–November 2026. In the map's view of 1860, 109 of them disappeared, not because anything about 1860 changed, but because editors moved their start dates from 1851 to later years. The game lets the player meet that change from the inside, without explaining the study.</p>
+<p>The game queries 1851. For these 763 objects, each snapshot returns the same set for every year from 1851 through 1860. The comparison runs from 763 matches on 12 April to 654 on 9 November. It tracks a change in the records, without establishing when a house was built or demolished.</p>
+</div></section>
+<section class="chapter" id="credits"><h2>Credits &amp; Licences</h2><div>
+<p>Map data by OpenHistoricalMap contributors (CC0). Street changes by OpenStreetMap Wiki contributors. Directory entries from the 1851 Königsberg address book (public domain).</p>
+<p>Three.js · <a href="no-35/THREE_LICENSE.txt">MIT licence</a>.</p>
+<p>No font files are embedded in the game. It requests local fonts under the licence of the installed copy. Baskerville, Snell Roundhand and Apple Chancery use the macOS licence when supplied by Apple. Times New Roman, Palatino Linotype, Georgia and Courier New use the applicable Microsoft product licence when supplied by Microsoft. The browser provides fallback fonts.</p>
+</div></section><dialog class="film-dialog" aria-labelledby="clip-title"><div class="film-panel"><div><h2 id="clip-title">Documentation</h2><button type="button">Close ×</button></div><video playsinline controls preload="none"></video><a>Open video file</a></div></dialog></main>
+<footer class="foot"><a href="archive.html">Archive</a><a href="#top">Back to top ↑</a></footer></body></html>

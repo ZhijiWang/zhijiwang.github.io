@@ -1,0 +1,76 @@
+/* The opening spread and the instrument share the work's paper and dark field. */
+.instrument-lead,.instrument{display:grid;align-items:center;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:5%;color:#f2eddf;background:#151513;isolation:isolate}
+.instrument-lead{padding:3.7% 5.4%}
+.invitation,.sheets{min-width:0}
+.invitation .label{font-size:clamp(13px,1.07vw,17px);color:#d1cabc;letter-spacing:.01em}
+.label span::before{content:"";display:inline-block;width:1.8em;vertical-align:middle;border-top:1px solid #7b776c;margin:0 .9em}
+.invitation :is(h1,h2){font:clamp(68px,7.9vw,136px)/1 var(--serif);margin:clamp(14px,1.5vw,30px) 0;letter-spacing:-.055em}
+.invitation h2 a,.home .work-heading a{text-decoration:none}
+.invitation .line{font:clamp(23px,2.04vw,34px)/1.19 var(--serif);letter-spacing:-.012em;max-width:28ch;text-wrap:pretty}
+.launch{display:flex;align-items:center;flex-wrap:wrap;gap:1em 1.7em;margin-top:clamp(25px,2.7vw,44px)}
+.launch a,.invitation .solo{font:clamp(15px,1.12vw,19px)/1.3 var(--sans)}
+.launch .start{background:#f2eddf;color:#191915;text-decoration:none;padding:15px 20px;display:flex;gap:30px;align-items:center;font-weight:500}
+.launch .start span{font-size:1.17em;line-height:1}
+.launch .start:focus-visible{outline-color:#fff}
+.invitation .solo{color:#ddd6c8;text-underline-offset:6px}
+.sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%;align-items:start;margin-inline:1%}
+.sheets .page-crop:last-child{margin-top:15%}
+.sheets:hover{opacity:.9}
+.home .double .diptych,.home .double .drift-thumb{aspect-ratio:2.39;width:100%;gap:5px}
+.home .double .diptych figure{overflow:hidden;position:relative}
+.home .double .diptych img{position:absolute;object-fit:cover;height:100%}
+.home .double .work-heading{flex-wrap:wrap;gap:5px 12px}
+.home .double .work-heading p{font-size:clamp(13px,1vw,16px)}
+.instrument{margin-top:clamp(20px,2.3vw,44px);padding:10px 4.5% 19px;grid-template-columns:minmax(0,38fr) minmax(0,62fr)}
+.instrument .invitation{padding:34px 0}
+.instrument h1{font-size:clamp(66px,7.2vw,115px)}
+.instrument .how{max-width:40ch;font:clamp(15px,1.13vw,19px)/1.54 var(--sans);color:#c9c3b8;margin:1.5em 0 2em}
+.how b{font-weight:500;color:#f2eddf}
+#instrument{display:block;width:100%;border:0;height:706px;scroll-margin-top:0}
+.recordings{margin:1.5em 0 1em;padding:0;list-style:none}
+.recordings li{display:flex;gap:1em;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.recordings span{font-variant-numeric:tabular-nums;color:var(--quiet)}
+@media(max-width:1000px){
+ .instrument-lead{grid-template-columns:46fr 54fr;padding:4%}
+ .instrument{grid-template-columns:34fr 66fr;gap:4%;padding-inline:3.5%}
+ .instrument h1{font-size:clamp(51px,6.3vw,68px)}
+ .launch{gap:14px 20px}
+ .launch .start{padding:13px 16px;gap:16px}
+ .invitation .line{font-size:22px}
+ .invitation .solo,.launch a{font-size:14px}
+}
+@media(max-width:800px){
+ .instrument{display:block;padding:10px 4.5%}
+ .instrument .invitation{padding:16px 0 0}
+ .instrument .line,.instrument .how{max-width:56ch}
+ .instrument .how{margin:12px 0;font-size:15px}
+ .instrument .invitation h1{font-size:54px;margin:9px 0 10px}
+ .instrument .invitation .solo{display:inline-block;padding-block:6px}
+ .home .front .focus{font-size:16px}
+}
+@media(max-width:700px){
+ .instrument-lead{display:block;padding:7% 6%}
+ .instrument-lead h2{font-size:clamp(58px,14vw,80px);margin:14px 0 9px}
+ .instrument-lead .line{max-width:32ch}
+ .sheets{margin:30px 3% 0;gap:7%}
+ .sheets .page-crop:last-child{margin-top:0}
+ .launch{margin-top:21px}
+ .home .double .diptych{grid-template-columns:1fr 1fr}
+ .home .front{gap:12px;padding:22px 0}
+ .home .front h1{font-size:clamp(28px,7.8vw,50px)}
+ .home .front .occupation{font-size:14px;max-width:none;margin-bottom:7px}
+ .home .front .focus{font-size:15px}
+ .instrument{margin:0 -5vw;padding:10px 3.2vw 5px}
+ .instrument .invitation{padding-inline:2vw}
+ .instrument .line{font-size:21px}
+ .instrument .how{font-size:14px}
+ .instrument .invitation h1{font-size:48px}
+ .dry .mast{border-bottom:0}
+}
+@media(max-width:380px){
+ .launch{column-gap:12px}.launch .start{padding:13px;gap:11px}
+ .launch a,.launch .solo{font-size:13px}
+}
+
+/* Match the page gutters until the 650px width change in base.css. */
+@media(min-width:651px) and (max-width:700px){.instrument{margin-inline:-4.5vw}}
