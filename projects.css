@@ -38,36 +38,30 @@
 .recording .chapter .actions a{white-space:normal}
 .recording #screen{min-width:0}
 .recording .screen{width:100%}
-.poem .screen{aspect-ratio:8/5}
-.takes{align-self:center}
-.takes h2{font:var(--small)/1.4 var(--sans);letter-spacing:0;color:var(--quiet);margin:1em 0 .65em}
-.takes ul{padding:0;margin:0;list-style:none;border-top:1px solid var(--line)}
-.takes li{border-bottom:1px solid var(--line)}
-.takes a{display:flex;gap:.8em;justify-content:space-between;align-items:center;padding:clamp(13px,1.2vw,22px) 0;font-size:clamp(16px,1.25vw,22px);text-decoration:none}
-.takes a span{display:flex;align-items:center;gap:.6em}
-.takes a span:before{content:"";border:solid transparent;border-width:.32em 0 .32em .47em;border-left-color:currentColor}
-.takes a[aria-current=true]{color:var(--accent);font-weight:500}
-.takes a:hover span{text-decoration:underline;text-underline-offset:.23em}
-.takes time{font-size:.9em;font-variant-numeric:tabular-nums}
+.poem .feature-layout{grid-template-columns:minmax(0,73fr) minmax(0,27fr);gap:clamp(24px,3.25vw,58px)}
+.poem .screen{aspect-ratio:16/9}
+.film-cues{align-self:center;padding-bottom:2em}
+.film-cues .synopsis{margin-bottom:clamp(18px,2.25vw,40px)}
+.film-cues ol{list-style:none;margin:0;padding:0}
+.film-cues li{border-top:1px solid var(--line)}
+.film-cues a{display:flex;align-items:baseline;gap:1.2em;padding:clamp(11px,1vw,19px) 0;text-decoration:none;font-size:clamp(16px,1.25vw,22px)}
+.film-cues time{font-variant-numeric:tabular-nums;color:var(--accent);font-size:.86em;letter-spacing:.025em}
+.film-cues a:is(:hover,:focus-visible){color:var(--accent);text-decoration:underline;text-underline-offset:.2em;opacity:1}
 .statement-text p:first-child{font:clamp(23px,1.95vw,34px)/1.28 var(--serif);letter-spacing:-.01em}
 .poem #recordings details{margin-top:1.2em}
 .recording figcaption{flex-wrap:wrap;row-gap:4px}
 .recording figcaption a{white-space:nowrap}
 @media(max-width:940px){
- .poem .feature-layout{display:flex;flex-direction:column;gap:0;align-items:stretch}
- .poem .takes{display:contents}
- .poem .takes .synopsis{order:-2;max-width:54ch;margin:0 0 20px}
- .poem .takes h2{order:-1;margin:0 0 8px}
- .poem .takes ul{width:100%;display:flex;flex-wrap:wrap;order:-1;gap:4px 24px;padding:5px 0 10px}
- .poem .takes li{border:0}
- .poem .takes a{padding:7px 0;font-size:15px}
+ .poem .feature-layout{display:block}
+ .film-cues{padding:0;margin-top:20px}
+ .film-cues .synopsis{display:none}
+ .film-cues ol{display:grid;grid-template-columns:1fr 1fr;column-gap:4vw}
+ .film-cues a{gap:.7em}
  .poem #statement{margin-top:36px}
 }
 @media(max-width:560px){
- .poem .takes ul{display:block;border-top:0;margin-bottom:9px}
- .poem .takes h2{margin-bottom:5px}
- .poem .takes li{border-top:1px solid var(--line)}
- .poem .takes a{padding:9px 0}
+ .film-cues a{flex-direction:column;gap:1px;font-size:15px;line-height:1.35}
+ .poem .play-text{padding:.6em .95em;font-size:13px;bottom:6%}
  .recording .film-heading{margin-bottom:19px}
  .recording h1{font-size:clamp(46px,12vw,65px)}
 }
