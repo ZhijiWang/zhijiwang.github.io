@@ -13,16 +13,16 @@
 <nav aria-label="Primary"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="location">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav></header>
 <main id="main">
 <div class="context"><a href="index.html#research">← Research</a><span>Research software · Python</span></div>
-<header class="paper-head"><h1>TRIM-HAA</h1><p class="deck">When a reader and a language model give a text the same label, do they point to the same passage as evidence?</p></header>
-<section class="chapter"><h2>One label, two passages</h2><div>
-<p>In test case C02, the reader selects the first passage. The model selects the second. Both assign the same label. A comparison of labels alone would miss the difference.</p>
+<header class="paper-head"><h1>TRIM-HAA</h1><p class="deck">A research software prototype for comparing the textual evidence behind human and language-model annotations.</p></header>
+<section class="chapter"><h2>Evidence-level disagreement</h2><div>
+<p>In synthetic test case C02, two annotation records assign the same label to a text while selecting different passages as evidence. The example illustrates a form of disagreement that label-level comparison cannot detect.</p>
 <div class="comparison test"><div><span>Reader · label_a</span><strong>C02_S1</strong></div><div><span>Model · label_a</span><strong>C02_S2</strong></div></div>
 <p class="guide">Synthetic example from the software tests. The identifiers refer to two different segments of the same text.</p>
 </div></section>
 <section class="chapter"><h2>How it works</h2><div>
-<p>TRIM-HAA stores the selected text segments alongside the label, the reasoning behind it and the reader’s uncertainty. It preserves the initial record so that later readings can be compared with it.</p>
-<p>The comparison counts the segments the two records share and divides by the number of distinct segments either record selects. Here the overlap is zero. The score describes where the readings draw their evidence. It cannot decide which interpretation is better.</p>
-<p class="guide">Software prototype. This example tests the comparison routine. It provides no evidence of an effect on human readers.</p>
+<p>TRIM-HAA records labels, selected text segments, explanatory reasoning and reader uncertainty. Initial annotations are retained for comparison with subsequent annotation records.</p>
+<p>The prototype calculates Jaccard similarity between the sets of selected segments: the size of their intersection divided by the size of their union. The example produces a score of zero despite agreement on the label. This measures overlap in selected evidence; interpretive validity requires separate assessment.</p>
+<p class="guide">Research software prototype. The synthetic case verifies the comparison routine; it is not a result from a human-participant study.</p>
 <div class="actions"><a href="https://github.com/ZhijiWang/TRIM">View code and documentation ↗</a></div></div></section>
 </main>
 <footer class="foot"><a href="index.html#research"><span aria-hidden="true">←</span> Research</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
