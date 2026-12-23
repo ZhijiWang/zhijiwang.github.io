@@ -1,0 +1,1 @@
+var e=[`N`,`E`,`S`,`W`],t=[[0,-1],[1,0],[0,1],[-1,0]],n=t=>e.indexOf(t),r=e=>({left:3,back:0,right:1})[e],i=(e,t)=>(e+r(t))%4,a=(e,t)=>t+`:`+e,o=(e,t)=>e<t?-1:+(e>t),s=e=>[...new Set(e)],c=(e,n,r=1)=>[e[0]+t[n][0]*r,e[1]+t[n][1]*r];export{c as a,n as i,o as n,s as o,e as r,i as s,a as t};

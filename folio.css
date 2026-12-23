@@ -511,13 +511,11 @@ pre{white-space:pre-wrap;font-size:clamp(13px,1vw,17px);overflow-wrap:anywhere;b
 .film-time{position:absolute;bottom:6%;left:4%;color:#fff;background:#171511e8;padding:.43em .78em;font:var(--tiny)/1.2 var(--sans);font-variant-numeric:tabular-nums}
 a:hover .film-time{background:var(--red)}
 .gallery .cutting-room{grid-column:9/-1;align-self:center}
-.cut-lines{display:flex;gap:5%;aspect-ratio:5.4;align-items:center;margin-bottom:1.1em}
-.cut-lines span{display:block;height:100%;width:47.5%;border:solid var(--hair);border-width:1px 0;position:relative}
-.cut-lines span:before{content:"";position:absolute;inset:50% 0 auto;height:1px;background:var(--red)}
-.cut-lines span:first-child:before{transform-origin:right;transform:rotate(-6deg)}
-.cut-lines span:last-child:after{content:"";position:absolute;left:0;top:0;height:100%;width:1px;background:var(--red)}
-.cutting-room .plate-title{margin-top:0}
-.gallery .cutting-room h3{font-style:italic}
+.eyeline .screen,.eyeline .watch video{aspect-ratio:1232/900}
+.eyeline .field-notes{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.7vw,32px)}
+.eyeline .aside{align-self:center}
+.eyeline .actions .go{font-size:clamp(20px,1.5vw,26px)}
+@media(max-width:740px){.eyeline .field-notes{grid-template-columns:1fr;gap:25px}}
 #photography-film #dry-down.plate{grid-column:1/6;margin-top:0}
 #photography-film #film.plate{grid-column:7/-1}
 .gallery .margins{grid-column:1/-1;display:grid;grid-template-columns:25% 1fr;column-gap:3%;align-items:baseline}
@@ -551,6 +549,5 @@ a:hover .film-time{background:var(--red)}
 @media(max-width:620px){
  .gallery .cutting-room{width:100%}
  .gallery .margins{display:flex;align-items:start}
- .cut-lines{aspect-ratio:7}
 }
 .review .games+.screening{margin-top:clamp(30px,3.4vw,62px);padding-top:clamp(30px,3.4vw,62px);border-top:1px solid var(--hair)}
