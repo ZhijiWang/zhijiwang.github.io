@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://zhijiwang.github.io/konigsberg-1860.html">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="dry-down/web/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="folio.css">
+<link rel="stylesheet" href="folio.css?v=24">
 <meta property="og:site_name" content="Zhiji Wang">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Königsberg, 1860 — Zhiji Wang">
@@ -18,18 +18,18 @@
 
 <script defer src="records.js"></script>
 <script defer src="map.js"></script>
-<script defer src="folio.js"></script>
+<script defer src="folio.js?v=24"></script>
 </head>
 <body id="top" class="study konigsberg-1860">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast">
 <a class="name" href="index.html">Zhiji Wang<span lang="zh-Hans" class="seal">王治霁</span></a>
-<span class="role">Artist, filmmaker and researcher <br>in computational media</span>
-<nav aria-label="Main"><a href="index.html#works">Work</a><a href="index.html#research" aria-current="page">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a></nav>
+<span class="role">Artist &amp; researcher <br>Canberra, Australia</span>
+<nav aria-label="Main"><a href="index.html#works">Work</a><a href="research.html" aria-current="page">Research</a><a href="index.html#about">About</a><a href="about.html#cv">CV</a><a class="nav-paper" href="writing/What-Counts-as-Manipulation.pdf" aria-label="Read the writing sample, PDF, 38 pages">Writing sample <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main id="main">
-<div class="crumb"><a href="index.html#research">← &nbsp; Research</a></div><header class="heading"><h1>Königsberg, 1860</h1><p class="medium">Research</p></header><p class="subtitle">What does the date next to a building mean?</p><div class="actions"><a href="no-35.html">Playable visualisation · No. 35 ↗</a><a href="#method">How I compared the records ↓</a></div>
- <div class="standfirst"><p>I ran the same search for Königsberg in 1860 against two versions of OpenHistoricalMap. In the first I found 763 objects. In the second I found 654. What had changed about 1860?</p></div>
+<div class="crumb"><a href="research.html">← &nbsp; Research</a></div><header class="heading"><h1>Königsberg, 1860</h1><p class="medium">Research</p></header><p class="subtitle">What does the date next to a building mean?</p><div class="actions"><a href="no-35.html">Playable visualisation · No. 35 ↗</a><a href="#method">How I compared the records ↓</a></div>
+ <div class="standfirst"><p>I asked for Königsberg in 1860 twice. In April the map returned 763 objects. In November it returned 654. All 109 missing objects were still there, filed under later dates.</p></div>
  <section id="comparison" aria-label="Two views of Königsberg in 1860">
  <div class="pair maps">
  <figure><h2><span>12 April 2026</span><span id="first-count">763</span></h2><canvas width="1100" height="1100" id="first" role="img" aria-label="All 763 objects in the study match on 12 April."></canvas><figcaption>Reference version · 00:33 UTC</figcaption></figure>
@@ -66,15 +66,15 @@ function includes(i,t,open,year=1851) {
  const lo=a?limit(a,false):0,hi=limit(b,true)
  return lo&lt;=hi &amp;&amp; lo&lt;=year*10000+1231 &amp;&amp; hi&gt;=year*10000+101
 }</code></pre>
-<p>The two maps use the precomputed inclusion flags for each version. I chose the comparison and the two rules. AI tools assisted with the reconstruction code, checks and display.</p><a href="records.js">Map points and inclusion flags ↗</a>
+<p>The two maps use the precomputed inclusion flags for each version. I chose the comparison dates and tested two ways of handling an unknown start. The code above shows how the game applies those rules.</p><a href="records.js">Map points and inclusion flags ↗</a>
 </details></div></section>
 <section class="essay block"><h2>The next shift</h2><div><p>For <i>No. 35</i> I went back to 1851. I checked every year from 1851 through 1860. Within this group, each version returned the same objects for all ten years under a given rule. I could use the year of the address book without changing which doors would light up.</p>
 <p>In the game you still have the letter. If you can’t find the address, you have to decide what to do with it.</p>
-<p class="medium">Research essay · A companion to my manuscript <i>Repairing Historical Dates</i>. Data by OpenHistoricalMap contributors (CC0). Street history from OpenStreetMap Wiki contributors.</p>
+<p class="medium">Research essay accompanying my study of date corrections in OpenHistoricalMap. Data by OpenHistoricalMap contributors (CC0). Street history from OpenStreetMap Wiki contributors.</p>
 <div class="actions"><a href="no-35.html">No. 35 ↗</a><a href="https://www.openhistoricalmap.org/relation/2745903/history">Object history ↗</a><a href="https://archive.org/details/addressbookskonigsberg/1851_Adre%C3%9Fbuch%20der%20Haupt-%20und%20Residenzstadt%20K%C3%B6nigsberg/">1851 address book ↗</a></div></div></section>
 
 </main>
-<footer><a href="archive.html">Archive</a><a href="ucsc.html">For UCSC reviewers</a><a href="mailto:wangzhiji08@gmail.com">wangzhiji08@gmail.com</a><a href="#top">Back to top ↑</a></footer>
+<footer><a href="archive.html">Archive</a><a href="research.html">Research &amp; writing</a><a href="ucsc.html">For UCSC reviewers</a><a href="mailto:wangzhiji08@gmail.com">wangzhiji08@gmail.com</a><a href="#top">Back to top ↑</a></footer>
 
 </body>
 </html>
