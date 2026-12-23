@@ -266,3 +266,14 @@ pre{white-space:pre-wrap;font-size:clamp(13px,1vw,17px);overflow-wrap:anywhere;b
 }
 @media(max-width:389px){.role{max-width:10.1em}}
 @media(min-width:641px){.manipulation .heading h1{max-width:none}.manipulation .heading{display:block}.manipulation .heading .medium{display:none}}
+
+@media(min-width:940px){.home .works{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:641px) and (max-width:939px){.home #dwell{grid-column:1/-1}.home #dwell img{aspect-ratio:2.4}.home #dwell .brief{max-width:66ch}}
+.dwell .field-notes{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.7vw,32px)}
+.dwell .school{aspect-ratio:16/9;overflow:hidden;position:relative}
+.dwell .school img{width:164%;position:absolute;top:-33%;left:-32%}
+.dwell .actions a{white-space:nowrap}
+.dwell .evidence{margin-top:1.6em}
+.dwell details .entry{font:italic 400 clamp(24px,2vw,36px)/1.2 var(--serif)}
+.dwell .archive-view{margin-top:clamp(25px,3.6vw,72px)}
+@media(max-width:740px){.dwell .field-notes{grid-template-columns:1fr;gap:25px}}
